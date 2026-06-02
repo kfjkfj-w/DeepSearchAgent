@@ -1,0 +1,24 @@
+[project]
+name = "deep-research-agent"
+version = "0.1.0"
+description = "AI Deep Research Agent - 多智能体协作的深度调研与长研报生成系统"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.135.1",
+    "langchain>=1.2.12",
+    "langchain-openai>=1.1.11",
+    "langgraph>=1.1.2",
+    "langgraph-checkpoint-mongodb>=0.0.2",
+    "loguru>=0.7.3",
+    "motor>=3.7.0",
+    "python-dotenv>=1.2.2",
+    "uvicorn>=0.42.0",
+    "pydantic-settings",
+    "jinja2",
+    "httpx",
+    "sse-starlette",
+    "mcp>=0.1.0",
+    "tiktoken>=0.7.0",
+    "jieba",
+    "markdown",
+]
