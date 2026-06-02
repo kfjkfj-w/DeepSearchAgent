@@ -1,5 +1,3 @@
-# DeepSearchAgent
-
 # Deep Research Agent
 
 > 基于多智能体协作的深度调研与长研报生成系统
